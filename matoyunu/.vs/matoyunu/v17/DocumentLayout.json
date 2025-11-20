@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|c:\\users\\administrator\\desktop\\c#\\matoyunu\\matoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|solutionrelative:matoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\oyun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|solutionrelative:matoyunu\\oyun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\baslangic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|solutionrelative:matoyunu\\baslangic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93800638-D911-4679-A218-44524CCA3B4B}|matoyunu\\matoyunu.csproj|solutionrelative:matoyunu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Form1.cs",
+              "RelativeDocumentMoniker": "matoyunu\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Form1.cs*",
+              "RelativeToolTip": "matoyunu\\Form1.cs*",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAHwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:20:05.319Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Oyun.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Oyun.cs",
+              "RelativeDocumentMoniker": "matoyunu\\Oyun.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Oyun.cs",
+              "RelativeToolTip": "matoyunu\\Oyun.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:57:28.155Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Baslangic.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Baslangic.cs",
+              "RelativeDocumentMoniker": "matoyunu\\Baslangic.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Baslangic.cs [Tasar\u0131m]",
+              "RelativeToolTip": "matoyunu\\Baslangic.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:25:22.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Form1.cs",
+              "RelativeDocumentMoniker": "matoyunu\\Form1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\c#\\matoyunu\\matoyunu\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "matoyunu\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T10:05:14.39Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

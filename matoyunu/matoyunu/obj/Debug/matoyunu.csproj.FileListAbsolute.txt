@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\bin\Debug\matoyunu.exe.config
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\bin\Debug\matoyunu.exe
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\bin\Debug\matoyunu.pdb
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.Form1.resources
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.Properties.Resources.resources
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.exe
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.pdb
+C:\Users\Administrator\Desktop\c#\matoyunu\matoyunu\obj\Debug\matoyunu.Baslangic.resources
